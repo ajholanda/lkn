@@ -1,4 +1,5 @@
 *.pdf
+*.net
 
 # Emacs backup
 *~
