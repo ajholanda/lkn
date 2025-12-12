@@ -4,5 +4,8 @@
 # Emacs backup
 *~
 
+# Data directory
+data
+
 # Python
 __pycache__
