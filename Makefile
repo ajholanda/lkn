@@ -2,6 +2,9 @@ DATA_FNs := $(shell find data *.net)
 
 default: scc.pdf
 
+data/linux-git:
+	clone https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git data/linux-git
+
 data: funcall-graphs
 	./$< --data
 
